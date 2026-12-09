@@ -2,6 +2,7 @@
 
 [![Lean 4](https://img.shields.io/badge/Lean-4.36.0_(Init--only)-blue)](https://lean-lang.org/)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
+[![unsolved-science PR](https://img.shields.io/badge/unsolved--science-PR_%234833-purple)](https://github.com/Okidoki9903/unsolved-science/pull/4833)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) complete resolution of **two open problems** from Hector Pasten, Thanases Pheidas, and Xavier Vidaux, *A survey on Büchi's problem: new presentations and open problems* (*Zapiski Nauchnykh Seminarov POMI* 377, 2010, pp. 111–140; *J. Math. Sci.* 171(6), pp. 765–781; `FORM-20276`):
 
