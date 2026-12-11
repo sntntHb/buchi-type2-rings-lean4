@@ -1,0 +1,16 @@
+{
+  "title": "Type 2 Rings and Intersections for Büchi's Problem (Pasten–Pheidas–Vidaux 2010) in Lean 4",
+  "description": "Standalone pure Lean 4 resolution of Section 13 Problem 6 (Type 2 ring) and Open Problem 5.1(2) in Pasten-Pheidas-Vidaux 2010 Buchi's problem survey (FORM-20276)",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ]
+}
